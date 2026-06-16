@@ -24,7 +24,7 @@ int main(int argc, char *argv[]) {
     auto *opt_atlas_src_dir    = build_atlas_cmd->add_option("-s,--source", opt_val_atlas_src_dir, "Source directory");
     auto *opt_atlas_output_dir = build_atlas_cmd->add_option("-o,--output", opt_val_atlas_output_dir, "Atlas output path");
     auto *opt_atlas_tile_size  = build_atlas_cmd->add_option("-t,--tile-size", opt_val_atlas_tile_size, "Tile size");
-    auto *opt_atlas_size       = build_atlas_cmd->add_option("-S,--atlas-size", opt_val_atlas_size,
+    auto *opt_atlas_size       = build_atlas_cmd->add_option("-a,--atlas-size", opt_val_atlas_size,
                                                              "Maximum atlas size"); // may not be able to generate an atlas of this size, but won't generate one larger than this.
 
     try {
