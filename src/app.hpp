@@ -84,7 +84,9 @@ class App {
     vk::raii::Instance _instance{nullptr};
     vk::raii::PhysicalDevice _physical_device{nullptr};
     vk::raii::Device _device{nullptr};
-    std::vector<vk::raii::Queue> _queues{};
+    std::vector<vk::raii::Queue> _graphics_queues{};
+    std::vector<vk::raii::Queue> _transfer_queues{};
+    uint32_t _graphics_family, _transfer_family;
 
     void _setup_vulkan_context();
 
